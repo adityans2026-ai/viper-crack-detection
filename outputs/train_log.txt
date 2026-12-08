@@ -1,0 +1,27 @@
+VIPER Crack Detection Training | run_id=20261208_054344_3f94ed
+Device: cpu
+Data dir: C:\datasets\viper_split | max_per_class=None | batch_size=32 | seed=42
+Train samples: 39405 (crack=5942, no_crack=33463) | Val samples: 8323
+Class weights (from train only): [3.315802812576294, 0.5887846350669861]
+
+--- Phase: head | epochs=3 | lr=0.001 ---
+Epoch  1 [head     1/3] train_loss=0.5277 train_acc=0.7701 | val_loss=0.3797 val_acc=0.8519 P=0.5022 R=0.6339 F1=0.5604 F2=0.6023 | lr=1.0e-03 time=469.50s *BEST*
+Epoch  2 [head     2/3] train_loss=0.4993 train_acc=0.7949 | val_loss=0.4669 val_acc=0.7978 P=0.4019 R=0.7315 F1=0.5187 F2=0.6284 | lr=1.0e-03 time=277.65s *BEST*
+Epoch  3 [head     3/3] train_loss=0.4927 train_acc=0.7994 | val_loss=0.4379 val_acc=0.8187 P=0.4342 R=0.7153 F1=0.5404 F2=0.6333 | lr=1.0e-03 time=271.29s *BEST*
+
+--- Phase: finetune | epochs=12 | lr=0.0001 ---
+Epoch  4 [finetune 1/12] train_loss=0.4086 train_acc=0.8553 | val_loss=0.3317 val_acc=0.8821 P=0.5746 R=0.8040 F1=0.6703 F2=0.7446 | lr=1.0e-04 time=861.35s *BEST*
+Epoch  5 [finetune 2/12] train_loss=0.3660 train_acc=0.8756 | val_loss=0.2772 val_acc=0.9052 P=0.6516 R=0.7815 F1=0.7107 F2=0.7515 | lr=1.0e-04 time=1098.61s *BEST*
+Epoch  6 [finetune 3/12] train_loss=0.3450 train_acc=0.8880 | val_loss=0.3036 val_acc=0.8916 P=0.5978 R=0.8331 F1=0.6961 F2=0.7723 | lr=1.0e-04 time=1468.08s *BEST*
+Epoch  7 [finetune 4/12] train_loss=0.3247 train_acc=0.8952 | val_loss=0.2607 val_acc=0.9102 P=0.6685 R=0.7887 F1=0.7236 F2=0.7613 | lr=1.0e-04 time=743.48s
+Epoch  8 [finetune 5/12] train_loss=0.3199 train_acc=0.8951 | val_loss=0.2306 val_acc=0.9280 P=0.7518 R=0.7718 F1=0.7616 F2=0.7677 | lr=1.0e-04 time=674.97s
+Epoch  9 [finetune 6/12] train_loss=0.3115 train_acc=0.8977 | val_loss=0.2621 val_acc=0.9110 P=0.6613 R=0.8250 F1=0.7341 F2=0.7861 | lr=1.0e-04 time=670.19s *BEST*
+Epoch 10 [finetune 7/12] train_loss=0.3054 train_acc=0.9011 | val_loss=0.2407 val_acc=0.9213 P=0.7106 R=0.7960 F1=0.7509 F2=0.7773 | lr=1.0e-04 time=765.27s
+Epoch 11 [finetune 8/12] train_loss=0.2987 train_acc=0.9048 | val_loss=0.2834 val_acc=0.8964 P=0.6108 R=0.8403 F1=0.7074 F2=0.7816 | lr=1.0e-04 time=756.15s
+Epoch 12 [finetune 9/12] train_loss=0.2864 train_acc=0.9050 | val_loss=0.2591 val_acc=0.9060 P=0.6424 R=0.8331 F1=0.7254 F2=0.7864 | lr=5.0e-05 time=695.92s *BEST*
+Epoch 13 [finetune 10/12] train_loss=0.2759 train_acc=0.9091 | val_loss=0.2457 val_acc=0.9108 P=0.6611 R=0.8242 F1=0.7337 F2=0.7854 | lr=5.0e-05 time=677.70s
+Epoch 14 [finetune 11/12] train_loss=0.2755 train_acc=0.9086 | val_loss=0.2616 val_acc=0.9058 P=0.6413 R=0.8347 F1=0.7253 F2=0.7872 | lr=5.0e-05 time=673.67s *BEST*
+Epoch 15 [finetune 12/12] train_loss=0.2678 train_acc=0.9102 | val_loss=0.2526 val_acc=0.9102 P=0.6569 R=0.8323 F1=0.7343 F2=0.7901 | lr=2.5e-05 time=679.16s *BEST*
+
+Training complete. Best epoch=15, best val crack F2=0.7901, best val loss=0.2526
+Checkpoint saved to: models\best_model.pt

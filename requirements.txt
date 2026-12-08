@@ -1,0 +1,15 @@
+# VIPER Crack Detection Module - Pinned Dependencies
+# Tested on Windows with Python 3.13.14.
+#
+# Install PyTorch and torchvision BEFORE running `pip install -r requirements.txt`:
+#   CPU build (tested with torch==2.15.0+cpu, torchvision==0.29.2+cpu):
+#     pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   NVIDIA GPU build: use the official PyTorch selector at https://pytorch.org/get-started/locally/
+
+opencv-python-headless==5.1.0.95
+numpy==2.5.4
+scikit-learn==1.9.1
+matplotlib==3.11.2
+streamlit==1.68.0
+pillow==13.0.0
+pytest==9.2.0

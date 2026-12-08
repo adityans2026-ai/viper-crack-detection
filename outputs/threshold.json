@@ -1,0 +1,10 @@
+{
+  "threshold": 0.13,
+  "val_recall": 0.9524193548387097,
+  "val_precision": 0.30422462648119525,
+  "val_f1": 0.4611479890667708,
+  "val_false_positives": 2701,
+  "target_val_recall": 0.95,
+  "target_met": true,
+  "run_id": "20261208_054344_3f94ed"
+}

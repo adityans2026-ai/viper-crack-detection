@@ -1,0 +1,61 @@
+{
+  "accuracy": 0.599713055954089,
+  "crack_precision": 0.2728685612788632,
+  "crack_recall": 0.9439324116743472,
+  "crack_f1": 0.42335514984498795,
+  "crack_f2": 0.6327224052718287,
+  "per_class": {
+    "crack": {
+      "precision": 0.2728685612788632,
+      "recall": 0.9439324116743472,
+      "f1": 0.42335514984498795,
+      "support": 1302
+    },
+    "no_crack": {
+      "precision": 0.9810880829015544,
+      "recall": 0.5362503540073633,
+      "f1": 0.6934627357626808,
+      "support": 7062
+    }
+  },
+  "macro_avg": {
+    "precision": 0.6269783220902088,
+    "recall": 0.7400913828408553,
+    "f1": 0.5584089428038344
+  },
+  "confusion_matrix": [
+    [
+      1229,
+      73
+    ],
+    [
+      3275,
+      3787
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "crack",
+    "no_crack"
+  ],
+  "tp": 1229,
+  "fn": 73,
+  "fp": 3275,
+  "tn": 3787,
+  "roc_auc": 0.9147998352098444,
+  "pr_auc": 0.8089199884027388,
+  "test_count": 8364,
+  "class_counts": {
+    "crack": 1302,
+    "no_crack": 7062
+  },
+  "class_order": [
+    "crack",
+    "no_crack"
+  ],
+  "threshold": 0.13,
+  "threshold_source": "threshold.json",
+  "dataset_name": "SDNET2018",
+  "run_id": "20261208_054344_3f94ed",
+  "evaluated_at_utc": "2026-12-08T08:58:47.952923+00:00",
+  "status": "Working prototype trained on generic concrete-crack images (SDNET2018). Not validated for real-world pipe inspection."
+}
